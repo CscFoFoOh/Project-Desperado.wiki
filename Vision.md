@@ -127,7 +127,7 @@ Since this will be a school project there is no development cost. The cost comes
 
 This project will be developed on the open stack so we don’t have to worry about licenses for the languages or development software. We also won’t have to worry about any extra password security software because we will validate login through a free external method (such as a Twitter or Github login).
 
-Summary of System Features
+### Summary of System Features
 
 1. Project Creation
 2. Project Contributor User Search
